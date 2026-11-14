@@ -54,7 +54,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/centurylink.png
 access: 3rd-Party
@@ -262,6 +262,14 @@ common:
     url: rate-limits/centurylink-rate-limits.yml
   - type: DomainSecurity
     url: security/centurylink-domain-security.yml
+  - type: UsageTerms
+    url: terms/centurylink-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/centurylink-privacy-policy.yml
+  - type: Eligibility
+    url: eligibility/centurylink-eligibility.yml
+  - type: DataLicense
+    url: data-license/centurylink-data-license.yml
 x-enrichment:
   date: '2026-09-05'
   status: enriched

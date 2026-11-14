@@ -14,6 +14,12 @@ artifacts:
   conventions/centurylink-conventions.yml:
     method: unknown
     evidence: no authorship recorded
+  data-license/centurylink-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/centurylink-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   errors/centurylink-problem-types.yml:
     method: unknown
     evidence: no authorship recorded
@@ -29,10 +35,13 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -98,6 +107,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/centurylink-lifecycle.yml:
     method: unknown
     evidence: no authorship recorded
@@ -134,6 +146,9 @@ artifacts:
   press/2026-05-25-05-centurylink-data-center-sale-continues-trend.md:
     method: unknown
     evidence: no authorship recorded
+  privacy/centurylink-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/centurylink-rate-limits.yml:
     method: unknown
     evidence: no authorship recorded
@@ -155,6 +170,9 @@ artifacts:
   security/centurylink-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
+  terms/centurylink-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   well-known/centurylink-well-known.yml:
     method: unknown
     evidence: no authorship recorded
